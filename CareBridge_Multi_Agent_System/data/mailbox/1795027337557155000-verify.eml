@@ -1,0 +1,10 @@
+From: accounts@carebridge.example
+To: sheralisaleem@gmail.com
+Subject: Verify your CareBridge email
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Open the following link to continue:
+
+http://127.0.0.1:8000/verify-email?token=_adQGlCq5JNGhYLOAVG0lSP46ttbybVMlzkr8CF0c2U

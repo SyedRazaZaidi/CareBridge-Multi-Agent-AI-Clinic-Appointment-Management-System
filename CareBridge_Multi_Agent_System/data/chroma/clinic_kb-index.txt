@@ -1,0 +1,1 @@
+all-MiniLM-L6-v2 (ONNX via chromadb):c6c5d776eff0699907272a24a96ac6eef7ad526648ab8df0da3e41a3b8dff5f6
