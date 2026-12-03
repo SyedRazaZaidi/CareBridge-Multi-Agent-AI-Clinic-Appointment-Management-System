@@ -1,0 +1,1 @@
+{"ts": "2026-11-13T05:26:14.874+00:00", "session": "s-d07204", "kind": "info", "text": "session s-d07204 started for patient P1001; 7 MCP tools discovered: ['book_appointment', 'cancel_appointment', 'find_available_slots', 'get_slot', 'list_doctors', 'list_my_appointments', 'reschedule_appointment']"}

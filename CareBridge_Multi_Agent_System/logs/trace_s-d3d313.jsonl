@@ -1,0 +1,6 @@
+{"ts": "2026-11-13T05:08:19.429+00:00", "session": "s-d3d313", "kind": "info", "text": "session s-d3d313 started for patient P1003; 7 MCP tools discovered: ['book_appointment', 'cancel_appointment', 'find_available_slots', 'get_slot', 'list_doctors', 'list_my_appointments', 'reschedule_appointment']"}
+{"ts": "2026-11-13T05:08:42.059+00:00", "session": "s-d3d313", "kind": "user", "text": "Which appointments do I have booked?"}
+{"ts": "2026-11-13T05:08:43.772+00:00", "session": "s-d3d313", "kind": "tool_call", "name": "list_my_appointments", "args": {"patient_id": "P1003"}, "via": "MCP"}
+{"ts": "2026-11-13T05:08:43.793+00:00", "session": "s-d3d313", "kind": "tool_result", "name": "list_my_appointments", "result": {"ok": true, "count": 0, "appointments": []}}
+{"ts": "2026-11-13T05:08:50.715+00:00", "session": "s-d3d313", "kind": "assistant", "text": "You currently have no upcoming appointments booked."}
+{"ts": "2026-11-13T05:08:54.842+00:00", "session": "s-d3d313", "kind": "memory", "op": "session_summary_saved", "detail": "General enquiry (no bookings or preference changes)."}
