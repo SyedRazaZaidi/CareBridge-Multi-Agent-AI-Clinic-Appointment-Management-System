@@ -19,6 +19,12 @@ CareBridge is a simulated clinic with patient and doctor portals. A live LLM tur
 - **Presenters** can follow live handoffs and approval waits in the Assistant, open agent KPIs and source excerpts, and simulate slot conflicts or doctor leave.
 - **Policy and memory** support includes cited answers from the clinic knowledge base and saved scheduling preferences that carry across conversations.
 
+<img width="1440" height="1067" alt="home" src="https://github.com/user-attachments/assets/a59d9296-b254-4111-82b4-e55e98246b5d" />
+<img width="1440" height="880" alt="agents" src="https://github.com/user-attachments/assets/c2751cbd-08cb-49be-8905-802aab68b112" />
+<img width="1440" height="880" alt="assistant" src="https://github.com/user-attachments/assets/6e060b22-9698-43c9-b01c-7c123e7be332" />
+<img width="1440" height="880" alt="doctor-availability" src="https://github.com/user-attachments/assets/3627ce94-a230-44b8-aaf1-c20ba9637b64" />
+<img width="1440" height="880" alt="mcp" src="https://github.com/user-attachments/assets/8aefaa4f-0e97-44f9-a906-050f5320e305" />
+
 ## Quick start
 
 On Windows, use [`start-project.bat`](start-project.bat) with the [plain-text run guide](HOW_TO_RUN.txt).
